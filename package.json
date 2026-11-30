@@ -1,0 +1,25 @@
+{
+  "name": "npm-passkey-publisher-test",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Disposable package used to verify the generated stage-only OIDC workflow end to end. Not intended for real use.",
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Swcmb/npm-passkey-publisher-test.git"
+  },
+  "files": [
+    "index.js"
+  ],
+  "main": "index.js",
+  "scripts": {
+    "test": "node -e \"process.stdout.write('ok')\""
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
