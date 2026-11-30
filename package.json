@@ -1,6 +1,6 @@
 {
   "name": "npm-passkey-publisher-test",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
   "description": "Disposable package used to verify the generated stage-only OIDC workflow end to end. Not intended for real use.",
   "license": "GPL-3.0-or-later",
@@ -16,8 +16,7 @@
     "test": "node -e \"process.stdout.write('ok')\""
   },
   "publishConfig": {
-    "access": "public",
-    "provenance": true
+    "access": "public"
   },
   "engines": {
     "node": ">=20"
